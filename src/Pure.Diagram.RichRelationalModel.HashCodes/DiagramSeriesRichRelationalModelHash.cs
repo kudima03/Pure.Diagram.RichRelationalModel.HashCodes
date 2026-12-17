@@ -38,12 +38,15 @@ public sealed record DiagramSeriesRichRelationalModelHash : IDeterminedHash
 
     private readonly IDeterminedHash _sourceHash;
 
+    private readonly IDeterminedHash _colorHash;
+
     public DiagramSeriesRichRelationalModelHash(IDiagramSeriesRichRelationalModel model)
         : this(
             model.Id,
             model.DiagramId,
             (model as IDiagramSeriesRelationalModel).Label,
-            (model as IDiagramSeriesRelationalModel).Source
+            (model as IDiagramSeriesRelationalModel).Source,
+            (model as IDiagramSeriesRelationalModel).Color
         )
     { }
 
@@ -51,133 +54,299 @@ public sealed record DiagramSeriesRichRelationalModelHash : IDeterminedHash
         IGuid id,
         IGuid diagramId,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
-        : this(new DeterminedHash(id), diagramId, label, source) { }
+        : this(new DeterminedHash(id), diagramId, label, source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IGuid diagramId,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
-        : this(idHash, new DeterminedHash(diagramId), label, source) { }
+        : this(idHash, new DeterminedHash(diagramId), label, source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IDeterminedHash diagramIdHash,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
-        : this(id, diagramIdHash, new DeterminedHash(label), source) { }
+        : this(new DeterminedHash(id), diagramIdHash, label, source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IGuid diagramId,
         IDeterminedHash labelHash,
-        IString source
+        IString source,
+        IString color
     )
-        : this(id, diagramId, labelHash, new DeterminedHash(source)) { }
+        : this(new DeterminedHash(id), diagramId, labelHash, source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IGuid diagramId,
         IString label,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(new DeterminedHash(id), diagramId, label, sourceHash) { }
+        : this(new DeterminedHash(id), diagramId, label, sourceHash, color) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IGuid diagramId,
+        IString label,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramId, label, source, colorHash) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IDeterminedHash diagramIdHash,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
-        : this(idHash, diagramIdHash, new DeterminedHash(label), source) { }
+        : this(idHash, diagramIdHash, new DeterminedHash(label), source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IGuid diagramId,
         IDeterminedHash labelHash,
-        IString source
+        IString source,
+        IString color
     )
-        : this(idHash, diagramId, labelHash, new DeterminedHash(source)) { }
+        : this(idHash, new DeterminedHash(diagramId), labelHash, source, color) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IDeterminedHash diagramIdHash,
+        IDeterminedHash labelHash,
+        IString source,
+        IString color
+    )
+        : this(new DeterminedHash(id), diagramIdHash, labelHash, source, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IGuid diagramId,
         IString label,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(idHash, new DeterminedHash(diagramId), label, sourceHash) { }
-
-    public DiagramSeriesRichRelationalModelHash(
-        IGuid id,
-        IDeterminedHash diagramIdHash,
-        IDeterminedHash labelHash,
-        IString source
-    )
-        : this(new DeterminedHash(id), diagramIdHash, labelHash, source) { }
+        : this(idHash, new DeterminedHash(diagramId), label, sourceHash, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IDeterminedHash diagramIdHash,
         IString label,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(new DeterminedHash(id), diagramIdHash, label, sourceHash) { }
+        : this(new DeterminedHash(id), diagramIdHash, label, sourceHash, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IGuid diagramId,
         IDeterminedHash labelHash,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(id, new DeterminedHash(diagramId), labelHash, sourceHash) { }
+        : this(new DeterminedHash(id), diagramId, labelHash, sourceHash, color) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid diagramId,
+        IString label,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, new DeterminedHash(diagramId), label, source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IDeterminedHash diagramIdHash,
+        IString label,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramIdHash, label, source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IGuid diagramId,
+        IDeterminedHash labelHash,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramId, labelHash, source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IGuid diagramId,
+        IString label,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramId, label, sourceHash, colorHash) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IDeterminedHash diagramIdHash,
         IDeterminedHash labelHash,
-        IString source
+        IString source,
+        IString color
     )
-        : this(idHash, diagramIdHash, labelHash, new DeterminedHash(source)) { }
+        : this(idHash, diagramIdHash, labelHash, new DeterminedHash(source), color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IDeterminedHash diagramIdHash,
         IString label,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(idHash, diagramIdHash, new DeterminedHash(label), sourceHash) { }
+        : this(idHash, diagramIdHash, new DeterminedHash(label), sourceHash, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IGuid diagramId,
         IDeterminedHash labelHash,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(idHash, new DeterminedHash(diagramId), labelHash, sourceHash) { }
+        : this(idHash, new DeterminedHash(diagramId), labelHash, sourceHash, color) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IGuid id,
         IDeterminedHash diagramIdHash,
         IDeterminedHash labelHash,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
     )
-        : this(new DeterminedHash(id), diagramIdHash, labelHash, sourceHash) { }
+        : this(new DeterminedHash(id), diagramIdHash, labelHash, sourceHash, color) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash diagramIdHash,
+        IString label,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, diagramIdHash, new DeterminedHash(label), source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid diagramId,
+        IDeterminedHash labelHash,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, new DeterminedHash(diagramId), labelHash, source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IDeterminedHash diagramIdHash,
+        IDeterminedHash labelHash,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramIdHash, labelHash, source, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid diagramId,
+        IString label,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, new DeterminedHash(diagramId), label, sourceHash, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IDeterminedHash diagramIdHash,
+        IString label,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramIdHash, label, sourceHash, colorHash) { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IGuid diagramId,
+        IDeterminedHash labelHash,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramId, labelHash, sourceHash, colorHash) { }
 
     public DiagramSeriesRichRelationalModelHash(
         IDeterminedHash idHash,
         IDeterminedHash diagramIdHash,
         IDeterminedHash labelHash,
-        IDeterminedHash sourceHash
+        IDeterminedHash sourceHash,
+        IString color
+    )
+        : this(idHash, diagramIdHash, labelHash, sourceHash, new DeterminedHash(color))
+    { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash diagramIdHash,
+        IDeterminedHash labelHash,
+        IString source,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, diagramIdHash, labelHash, new DeterminedHash(source), colorHash)
+    { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash diagramIdHash,
+        IString label,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, diagramIdHash, new DeterminedHash(label), sourceHash, colorHash)
+    { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IGuid diagramId,
+        IDeterminedHash labelHash,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(idHash, new DeterminedHash(diagramId), labelHash, sourceHash, colorHash)
+    { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IGuid id,
+        IDeterminedHash diagramIdHash,
+        IDeterminedHash labelHash,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
+    )
+        : this(new DeterminedHash(id), diagramIdHash, labelHash, sourceHash, colorHash)
+    { }
+
+    public DiagramSeriesRichRelationalModelHash(
+        IDeterminedHash idHash,
+        IDeterminedHash diagramIdHash,
+        IDeterminedHash labelHash,
+        IDeterminedHash sourceHash,
+        IDeterminedHash colorHash
     )
     {
         _idHash = idHash;
         _diagramIdHash = diagramIdHash;
         _labelHash = labelHash;
         _sourceHash = sourceHash;
+        _colorHash = colorHash;
     }
 
     public IEnumerator<byte> GetEnumerator()
@@ -188,6 +357,7 @@ public sealed record DiagramSeriesRichRelationalModelHash : IDeterminedHash
                 .Concat(_diagramIdHash)
                 .Concat(_labelHash)
                 .Concat(_sourceHash)
+                .Concat(_colorHash)
         ).GetEnumerator();
     }
 

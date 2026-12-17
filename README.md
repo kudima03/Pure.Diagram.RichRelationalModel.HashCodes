@@ -17,7 +17,7 @@ Deterministic hash code implementations for diagram rich relational model entiti
 |---|---|---|
 | `DiagramRichRelationalModelHash` | `IDiagramRichRelationalModel` | Id, Title, Description, TypeId, Type, Series |
 | `DiagramTypeRichRelationalModelHash` | `IDiagramTypeRichRelationalModel` | Id, Name |
-| `DiagramSeriesRichRelationalModelHash` | `IDiagramSeriesRichRelationalModel` | Id, DiagramId, Label, Source |
+| `DiagramSeriesRichRelationalModelHash` | `IDiagramSeriesRichRelationalModel` | Id, DiagramId, Label, Source, Color |
 
 ## Dependencies
 
