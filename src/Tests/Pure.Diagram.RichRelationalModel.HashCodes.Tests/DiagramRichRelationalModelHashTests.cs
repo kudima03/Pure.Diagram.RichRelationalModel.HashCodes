@@ -7,6 +7,7 @@ using Pure.Primitives.Abstractions.Guid;
 using Pure.Primitives.Abstractions.String;
 using Pure.Primitives.Random.String;
 using Guid = Pure.Primitives.Guid.Guid;
+using String = Pure.Primitives.String.String;
 
 namespace Pure.Diagram.RichRelationalModel.HashCodes.Tests;
 
@@ -46,6 +47,7 @@ public sealed record DiagramRichRelationalModelHashTests
                     new Guid(),
                     new Guid(),
                     new RandomString(),
+                    new RandomString(),
                     new RandomString()
                 ),
             ]
@@ -75,6 +77,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -121,6 +124,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -165,6 +169,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -211,6 +216,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -255,6 +261,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -301,6 +308,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -345,6 +353,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -391,6 +400,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -435,6 +445,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -481,6 +492,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -525,6 +537,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -571,6 +584,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -615,6 +629,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -661,6 +676,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -705,6 +721,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -751,6 +768,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -795,6 +813,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -841,6 +860,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -885,6 +905,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -931,6 +952,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -975,6 +997,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1021,6 +1044,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1065,6 +1089,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1111,6 +1136,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1155,6 +1181,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1201,6 +1228,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1245,6 +1273,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1291,6 +1320,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1335,6 +1365,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1381,6 +1412,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1425,6 +1457,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1471,6 +1504,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1515,6 +1549,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1561,6 +1596,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1605,6 +1641,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1651,6 +1688,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1695,6 +1733,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1741,6 +1780,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1785,6 +1825,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1831,6 +1872,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1875,6 +1917,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -1921,6 +1964,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -1965,6 +2009,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2011,6 +2056,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2055,6 +2101,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2101,6 +2148,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2145,6 +2193,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2191,6 +2240,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2235,6 +2285,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2281,6 +2332,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2325,6 +2377,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2371,6 +2424,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2415,6 +2469,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2461,6 +2516,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2505,6 +2561,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2551,6 +2608,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2595,6 +2653,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2641,6 +2700,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2685,6 +2745,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2731,6 +2792,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2775,6 +2837,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2821,6 +2884,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2865,6 +2929,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -2911,6 +2976,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -2955,6 +3021,7 @@ public sealed record DiagramRichRelationalModelHashTests
             new DiagramSeriesRichRelationalModel(
                 new Guid(),
                 new Guid(),
+                new RandomString(),
                 new RandomString(),
                 new RandomString()
             ),
@@ -3011,6 +3078,7 @@ public sealed record DiagramRichRelationalModelHashTests
                 new Guid(),
                 new Guid(),
                 new RandomString(),
+                new RandomString(),
                 new RandomString()
             ),
         ];
@@ -3036,5 +3104,57 @@ public sealed record DiagramRichRelationalModelHashTests
                 series
             )
         );
+    }
+
+    [Fact]
+    public void ProduceDifferentHashForSeriesDifferingOnlyInColor()
+    {
+        IGuid id = new Guid();
+        IString title = new RandomString();
+        IString description = new RandomString();
+        IGuid typeId = new Guid();
+        IDiagramType type = new DiagramTypeRichRelationalModel(
+            new Guid(),
+            new RandomString()
+        );
+        IGuid seriesId = new Guid();
+        IGuid seriesDiagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+
+        DiagramRichRelationalModelHash first = new DiagramRichRelationalModelHash(
+            id,
+            title,
+            description,
+            typeId,
+            type,
+            [
+                new DiagramSeriesRichRelationalModel(
+                    seriesId,
+                    seriesDiagramId,
+                    label,
+                    source,
+                    new String("#1F77B4")
+                ),
+            ]
+        );
+        DiagramRichRelationalModelHash second = new DiagramRichRelationalModelHash(
+            id,
+            title,
+            description,
+            typeId,
+            type,
+            [
+                new DiagramSeriesRichRelationalModel(
+                    seriesId,
+                    seriesDiagramId,
+                    label,
+                    source,
+                    new String("#FF7F0E")
+                ),
+            ]
+        );
+
+        Assert.False(first.SequenceEqual(second));
     }
 }
