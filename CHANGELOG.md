@@ -6,6 +6,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.2.0.0] — 2026-12-17
+
+### Changed
+
+- **Breaking:** `DiagramSeriesRichRelationalModelHash` now includes the series
+  `Color` (a `#RRGGBB` hex string), hashed after `Source`. Every field-by-field
+  constructor takes a trailing `color` argument, either the raw `IString` or a
+  precomputed `IDeterminedHash`; the four-argument constructors are removed.
+- **Breaking:** Series and diagram hash values change, because series colors are
+  now part of `DiagramSeriesRichRelationalModelHash` and of the series hashes inside
+  `DiagramRichRelationalModelHash`.
+- Updated `Pure.Diagram.Model.HashCodes` and
+  `Pure.Diagram.RichRelationalModel.Abstractions` to `0.1.0-preview.2.0.0`.
+
 ## [0.1.0-preview.1.1.0] — 2026-11-11
 
 ### Added
