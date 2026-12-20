@@ -36,29 +36,45 @@ public sealed record DiagramRichRelationalModelHashTests
     [Fact]
     public void ProduceCorrectHashFromModel()
     {
+        IGuid id = new Guid();
+        IString title = new RandomString();
+        IString description = new RandomString();
+        IGuid typeId = new Guid();
+        IDiagramType type = new DiagramTypeRichRelationalModel(
+            new Guid(),
+            new RandomString()
+        );
+        IEnumerable<IDiagramSeries> series =
+        [
+            new DiagramSeriesRichRelationalModel(
+                new Guid(),
+                new Guid(),
+                new RandomString(),
+                new RandomString(),
+                new RandomString()
+            ),
+        ];
+
         IDiagramRichRelationalModel model = new DiagramRichRelationalModel(
-            new Guid(),
-            new RandomString(),
-            new RandomString(),
-            new Guid(),
-            new DiagramTypeRichRelationalModel(new Guid(), new RandomString()),
-            [
-                new DiagramSeriesRichRelationalModel(
-                    new Guid(),
-                    new Guid(),
-                    new RandomString(),
-                    new RandomString(),
-                    new RandomString()
-                ),
-            ]
+            id,
+            title,
+            description,
+            typeId,
+            type,
+            series
         );
 
-        DiagramRichRelationalModelHash expected = new DiagramRichRelationalModelHash(
-            model
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix
+                .Concat(new DeterminedHash(id))
+                .Concat(new DeterminedHash(title))
+                .Concat(new DeterminedHash(description))
+                .Concat(new DeterminedHash(typeId))
+                .Concat(new DiagramTypeHash(type))
+                .Concat(new DeterminedHash(series.Select(x => new DiagramSeriesHash(x))))
         );
-        DiagramRichRelationalModelHash actual = new DiagramRichRelationalModelHash(model);
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramRichRelationalModelHash(model));
     }
 
     [Fact]
