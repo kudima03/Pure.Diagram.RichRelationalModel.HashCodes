@@ -35,20 +35,30 @@ public sealed record DiagramSeriesRichRelationalModelHashTests
     [Fact]
     public void ProduceCorrectHashFromModel()
     {
+        IGuid id = new Guid();
+        IGuid diagramId = new Guid();
+        IString label = new RandomString();
+        IString source = new RandomString();
+        IString color = new RandomString();
+
         IDiagramSeriesRichRelationalModel model = new DiagramSeriesRichRelationalModel(
-            new Guid(),
-            new Guid(),
-            new RandomString(),
-            new RandomString(),
-            new RandomString()
+            id,
+            diagramId,
+            label,
+            source,
+            color
         );
 
-        DiagramSeriesRichRelationalModelHash expected =
-            new DiagramSeriesRichRelationalModelHash(model);
-        DiagramSeriesRichRelationalModelHash actual =
-            new DiagramSeriesRichRelationalModelHash(model);
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix
+                .Concat(new DeterminedHash(id))
+                .Concat(new DeterminedHash(diagramId))
+                .Concat(new DeterminedHash(label))
+                .Concat(new DeterminedHash(source))
+                .Concat(new DeterminedHash(color))
+        );
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramSeriesRichRelationalModelHash(model));
     }
 
     [Fact]

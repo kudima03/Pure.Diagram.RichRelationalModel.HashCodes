@@ -33,17 +33,19 @@ public sealed record DiagramTypeRichRelationalModelHashTests
     [Fact]
     public void ProduceCorrectHashFromModel()
     {
+        IGuid id = new Guid();
+        IString name = new RandomString();
+
         IDiagramTypeRichRelationalModel model = new DiagramTypeRichRelationalModel(
-            new Guid(),
-            new RandomString()
+            id,
+            name
         );
 
-        DiagramTypeRichRelationalModelHash expected =
-            new DiagramTypeRichRelationalModelHash(model);
-        DiagramTypeRichRelationalModelHash actual =
-            new DiagramTypeRichRelationalModelHash(model);
+        IEnumerable<byte> expected = new DeterminedHash(
+            _typePrefix.Concat(new DeterminedHash(id)).Concat(new DeterminedHash(name))
+        );
 
-        Assert.True(expected.SequenceEqual(actual));
+        Assert.Equal(expected, new DiagramTypeRichRelationalModelHash(model));
     }
 
     [Fact]
