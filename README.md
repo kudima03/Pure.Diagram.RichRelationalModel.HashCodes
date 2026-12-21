@@ -19,6 +19,17 @@ Deterministic hash code implementations for diagram rich relational model entiti
 | `DiagramTypeRichRelationalModelHash` | `IDiagramTypeRichRelationalModel` | Id, Name |
 | `DiagramSeriesRichRelationalModelHash` | `IDiagramSeriesRichRelationalModel` | Id, DiagramId, Label, Source, Color |
 
+## Comparing hashes
+
+Compare hashes byte by byte with `SequenceEqual`. `Equals`, `==` and `GetHashCode`
+throw `NotSupportedException` once they reach a `DeterminedHash`, so do not use the
+hash types as dictionary keys or compare them with `Equals`.
+
+```csharp
+bool same = new DiagramTypeRichRelationalModelHash(first)
+    .SequenceEqual(new DiagramTypeRichRelationalModelHash(second));
+```
+
 ## Dependencies
 
 - [`Pure.Diagram.RichRelationalModel.Abstractions`](https://github.com/kudima03/Pure.Diagram.RichRelationalModel.Abstractions) — rich relational diagram interfaces

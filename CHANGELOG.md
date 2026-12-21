@@ -6,6 +6,21 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** `Pure.HashCodes` updated to `3.0.0` and `Pure.Diagram.Model.HashCodes`
+  to `0.1.0-preview.3.0.0`. Strings are now hashed as UTF-16 little-endian code
+  units and aggregated hashes get a type prefix, so the hash values of every
+  `DiagramTypeRichRelationalModelHash`, `DiagramSeriesRichRelationalModelHash` and
+  `DiagramRichRelationalModelHash` change. Persisted hashes must be recomputed.
+- **Breaking:** the generated `Equals` of the three hash records now throws
+  `NotSupportedException` when it compares a `DeterminedHash` field, because
+  `DeterminedHash.Equals` throws since `Pure.HashCodes` `3.0.0`. `==` between two
+  different instances throws as well. `GetHashCode` already threw. Compare hashes
+  byte by byte with `SequenceEqual`.
+
 ## [0.1.0-preview.2.0.0] — 2026-12-17
 
 ### Changed
